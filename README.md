@@ -1,9 +1,5 @@
 # C# Windows Forms: Employee Details(Serialization PT.2)
 
-This repository contains the completed source code for Tutorial # on my YouTube channel. It demonstrates how to serialize and deserialize custom user objects to local binary files using C# and Windows Forms.
-
-**📺 Watch the full tutorial here:** (https://www.youtube.com/@CodedByVin).
-
 ## Features
 * Collects structured employee records (Name, Phone, Department, Salary) and validates fields prior to processing.
 * Persists instantiated `Employee` objects directly to a local binary file (`employees.binary`) using `FileStream` and `BinaryFormatter`.
